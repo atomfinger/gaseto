@@ -20,7 +20,7 @@ jobs:
       - uses: erlef/setup-beam@v1
         with:
           otp-version: "29"
-          gleam-version: "1.19.2"
+          gleam-version: "v1.20.0"
           rebar3-version: "3"
       - run: gleam format --check src test dev
       - name: Check the demos
@@ -64,7 +64,7 @@ jobs:
       - uses: erlef/setup-beam@v1
         with:
           otp-version: "29"
-          gleam-version: "1.19.2"
+          gleam-version: "v1.20.0"
           rebar3-version: "3"
       - uses: actions/setup-go@v7
         with:
